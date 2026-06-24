@@ -1,0 +1,6 @@
+[submodule "Infodex-infinity-win-distributable"]
+	path = Infodex-infinity-win-distributable
+	url = https://github.com/Priscillia-B/Infodex-infinity-win-distributable
+[submodule "Infodex-Infinity"]
+	path = Infodex-Infinity
+	url = https://github.com/Priscillia-B/Infodex-Infinity
